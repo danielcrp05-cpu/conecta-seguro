@@ -1,1 +1,158 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#124b63"><title>Conecta Seguro | ACE VI</title><link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.json"><script src="app.js" defer></script></head><body><a class="skip" href="#main">Ir ao conteúdo</a><header><div class="wrap"><a class="brand" href="#inicio">◈ Conecta Seguro</a><nav aria-label="Navegação"><a href="#inicio">Início</a><a href="#privacidade">Privacidade</a><a href="#sobre">Sobre</a></nav></div></header><main id="main" class="wrap"><section id="inicio" class="hero"><span>ACE VI • Quixadá</span><h1>Mais confiança na sua vida digital.</h1><p>Aprenda a reconhecer golpes e a usar seu celular com mais segurança.</p><a class="btn" href="#verificar">Verificar sinais de golpe</a><p id="connection" role="status"></p></section><section aria-label="Guias" class="cards"><a href="#verificar"><strong>01 · Mensagem suspeita</strong><p>Reconheça sinais de alerta antes de agir.</p></a><a href="#apps"><strong>02 · Aplicativos seguros</strong><p>Saiba o que conferir antes de instalar.</p></a><a href="#celular"><strong>03 · Meu celular está estranho</strong><p>Entenda problemas comuns.</p></a><a href="#golpe"><strong>04 · Sofri um golpe</strong><p>Descubra os primeiros passos.</p></a></section><section id="verificar" class="panel"><h2>Verificar sinais de golpe</h2><p>Responda sobre a mensagem recebida. Não cole links, senhas ou dados pessoais.</p><form id="quiz"><div id="questions"></div><button type="submit">Ver resultado</button> <button type="reset" class="secondary">Limpar</button></form><div id="result" role="status" aria-live="polite" tabindex="-1"></div></section><section id="apps" class="panel"><h2>Instalar aplicativos com segurança</h2><details><summary>Onde baixar?</summary><p>Prefira a loja oficial do aparelho. Confira o desenvolvedor e evite arquivos enviados por mensagens.</p></details><details><summary>Quais permissões aceitar?</summary><p>Permita apenas o necessário para a função. Um jogo simples não precisa dos seus contatos.</p></details><details><summary>Como manter o celular protegido?</summary><p>Atualize o sistema e os aplicativos, use bloqueio de tela e ative a verificação em duas etapas quando disponível.</p></details></section><section id="celular" class="panel"><h2>Meu celular está estranho</h2><details><summary>Anúncios abrindo sozinhos</summary><p>Revise aplicativos instalados recentemente e permissões de notificações. Procure assistência confiável se não conseguir resolver.</p></details><details><summary>Lentidão ou bateria acabando</summary><p>Confira armazenamento, atualizações e consumo de bateria nas configurações. Esses sintomas não comprovam a presença de vírus.</p></details><details><summary>Aplicativo que não consigo remover</summary><p>Não instale ferramentas desconhecidas para removê-lo. Procure suporte oficial ou assistência técnica confiável.</p></details></section><section id="golpe" class="panel"><h2>Sofri um golpe. E agora?</h2><ol><li>Interrompa o contato com o suspeito.</li><li>Se houver dinheiro envolvido, contate imediatamente seu banco pelos canais oficiais.</li><li>Troque senhas comprometidas em um aparelho confiável e encerre sessões desconhecidas.</li><li>Preserve evidências e procure a polícia para registrar a ocorrência.</li></ol><p>Não envie dinheiro para supostos serviços de recuperação.</p></section><section id="privacidade" class="panel"><h2>Privacidade</h2><p>O questionário é processado no seu navegador. Não solicitamos cadastro, localização, câmera, contatos ou senhas. As respostas não são enviadas nem gravadas pelo aplicativo. O navegador pode guardar arquivos do site para acesso offline. O serviço de hospedagem pode registrar dados técnicos de acesso.</p></section><section id="sobre" class="panel"><h2>Sobre o projeto</h2><p>MVP educacional da ACE VI — O App que Falta, Sistemas de Informação, UniCatólica. Proposta em validação com a comunidade.</p><p>Suporte: procure a equipe responsável pela ACE VI por meio da instituição parceira. O suporte da equipe termina com o semestre 2026.2. O canal de contato deve ser confirmado antes da entrega.</p><p>Este site oferece orientação educativa, não realiza diagnóstico de vírus nem certifica links.</p></section></main><footer class="wrap">Conecta Seguro · Projeto acadêmico ACE VI</footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#124b63" />
+    <title>Conecta Seguro | ACE VI</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <script src="app.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  </head>
+  <body>
+    <a class="skip" href="#main">Ir ao conteúdo</a>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#inicio">◈ Conecta Seguro</a>
+        <nav aria-label="Navegação">
+          <a href="#inicio">Início</a><a href="#privacidade">Privacidade</a
+          ><a href="#sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <section id="inicio" class="hero">
+        <span>ACE VI • Quixadá</span>
+        <h1>Mais confiança na sua vida digital.</h1>
+        <p>
+          Aprenda a reconhecer golpes e a usar seu celular com mais segurança.
+        </p>
+        <a class="btn" href="#verificar">Verificar sinais de golpe</a>
+        <p id="connection" role="status"></p>
+      </section>
+      <section aria-label="Guias" class="cards">
+        <a href="#verificar"
+          ><strong>01 · Mensagem suspeita</strong>
+          <p>Reconheça sinais de alerta antes de agir.</p></a
+        ><a href="#apps"
+          ><strong>02 · Aplicativos seguros</strong>
+          <p>Saiba o que conferir antes de instalar.</p></a
+        ><a href="#celular"
+          ><strong>03 · Meu celular está estranho</strong>
+          <p>Entenda problemas comuns.</p></a
+        ><a href="#golpe"
+          ><strong>04 · Sofri um golpe</strong>
+          <p>Descubra os primeiros passos.</p></a
+        >
+      </section>
+      <section id="verificar" class="panel">
+        <h2>Verificar sinais de golpe</h2>
+        <p>
+          Responda sobre a mensagem recebida. Não cole links, senhas ou dados
+          pessoais.
+        </p>
+        <form id="quiz">
+          <div id="questions"></div>
+          <button type="submit">Ver resultado</button>
+          <button type="reset" class="secondary">Limpar</button>
+        </form>
+        <div id="result" role="status" aria-live="polite" tabindex="-1"></div>
+      </section>
+      <section id="apps" class="panel">
+        <h2>Instalar aplicativos com segurança</h2>
+        <details>
+          <summary>Onde baixar?</summary>
+          <p>
+            Prefira a loja oficial do aparelho. Confira o desenvolvedor e evite
+            arquivos enviados por mensagens.
+          </p>
+        </details>
+        <details>
+          <summary>Quais permissões aceitar?</summary>
+          <p>
+            Permita apenas o necessário para a função. Um jogo simples não
+            precisa dos seus contatos.
+          </p>
+        </details>
+        <details>
+          <summary>Como manter o celular protegido?</summary>
+          <p>
+            Atualize o sistema e os aplicativos, use bloqueio de tela e ative a
+            verificação em duas etapas quando disponível.
+          </p>
+        </details>
+      </section>
+      <section id="celular" class="panel">
+        <h2>Meu celular está estranho</h2>
+        <details>
+          <summary>Anúncios abrindo sozinhos</summary>
+          <p>
+            Revise aplicativos instalados recentemente e permissões de
+            notificações. Procure assistência confiável se não conseguir
+            resolver.
+          </p>
+        </details>
+        <details>
+          <summary>Lentidão ou bateria acabando</summary>
+          <p>
+            Confira armazenamento, atualizações e consumo de bateria nas
+            configurações. Esses sintomas não comprovam a presença de vírus.
+          </p>
+        </details>
+        <details>
+          <summary>Aplicativo que não consigo remover</summary>
+          <p>
+            Não instale ferramentas desconhecidas para removê-lo. Procure
+            suporte oficial ou assistência técnica confiável.
+          </p>
+        </details>
+      </section>
+      <section id="golpe" class="panel">
+        <h2>Sofri um golpe. E agora?</h2>
+        <ol>
+          <li>Interrompa o contato com o suspeito.</li>
+          <li>
+            Se houver dinheiro envolvido, contate imediatamente seu banco pelos
+            canais oficiais.
+          </li>
+          <li>
+            Troque senhas comprometidas em um aparelho confiável e encerre
+            sessões desconhecidas.
+          </li>
+          <li>
+            Preserve evidências e procure a polícia para registrar a ocorrência.
+          </li>
+        </ol>
+        <p>Não envie dinheiro para supostos serviços de recuperação.</p>
+      </section>
+      <section id="privacidade" class="panel">
+        <h2>Privacidade</h2>
+        <p>
+          O questionário é processado no seu navegador. Não solicitamos
+          cadastro, localização, câmera, contatos ou senhas. As respostas não
+          são enviadas nem gravadas pelo aplicativo. O navegador pode guardar
+          arquivos do site para acesso offline. O serviço de hospedagem pode
+          registrar dados técnicos de acesso.
+        </p>
+      </section>
+      <section id="sobre" class="panel">
+        <h2>Sobre o projeto</h2>
+        <p>
+          MVP educacional da ACE VI — O App que Falta, Sistemas de Informação,
+          UniCatólica. Proposta em validação com a comunidade.
+        </p>
+        <p>
+          Suporte: procure a equipe responsável pela ACE VI por meio da
+          instituição parceira. O suporte da equipe termina com o semestre
+          2026.2. O canal de contato deve ser confirmado antes da entrega.
+        </p>
+        <p>
+          Este site oferece orientação educativa, não realiza diagnóstico de
+          vírus nem certifica links.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap">Conecta Seguro · Projeto acadêmico ACE VI</footer>
+  </body>
+</html>
