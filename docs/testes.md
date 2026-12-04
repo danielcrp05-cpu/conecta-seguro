@@ -57,8 +57,8 @@ A avaliação realizada teve caráter qualitativo, sem aplicação de instrument
 
 ## 7. Resultado final
 
-- Total de testes funcionais realizados: 12.
-- Testes aprovados: 12.
+- Total de testes funcionais realizados: 11.
+- Testes aprovados: 11.
 - Testes reprovados: 0.
 - Taxa de aprovação: 100%.
 
